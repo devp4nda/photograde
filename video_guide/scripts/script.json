@@ -1,0 +1,86 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "rate": "+2%",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "01_hook",
+      "stepBadge": "PHOTOGRADE • OFFLINE EXAM GRADER",
+      "headline": "Grade multiple-choice exams in seconds",
+      "tailPauseSec": 0.45,
+      "voiceover": "Grade multiple-choice papers in seconds, completely offline. Here's how to set up and scan an exam in PhotoGrade in five quick steps.",
+      "captions": [
+        "Grade multiple-choice papers in seconds, completely offline.",
+        "Here's how to set up and scan an exam in five quick steps."
+      ]
+    },
+    {
+      "id": "02_class_roster",
+      "stepBadge": "STEP 1 OF 5 • CLASS & ROSTER",
+      "headline": "Create a class and load your student list",
+      "tailPauseSec": 0.4,
+      "voiceover": "Step one: tap New Class to add your section, like BSCS 2A. Open the Students tab and tap Import CSV or XLSX to load your class roster in one go.",
+      "captions": [
+        "Step 1: Tap New Class to add a section like BSCS 2A.",
+        "Open Students and tap Import CSV/XLSX to load your roster."
+      ]
+    },
+    {
+      "id": "03_create_exam",
+      "stepBadge": "STEP 2 OF 5 • CREATE EXAM",
+      "headline": "Configure choices, sheet mode, and erasures",
+      "tailPauseSec": 0.4,
+      "voiceover": "Step two: create an exam. Set your item count, passing score, and choices, A to D or A to E. Pick your sheet type, like School Bordered Sheet, and choose your erasure rule.",
+      "captions": [
+        "Step 2: Set items, passing score, and choices (A–D or A–E).",
+        "Pick School Bordered Sheet and choose your erasure rule."
+      ]
+    },
+    {
+      "id": "04_answer_key",
+      "stepBadge": "STEP 3 OF 5 • ANSWER KEY",
+      "headline": "Import 5 formats offline or tap answers",
+      "tailPauseSec": 0.4,
+      "voiceover": "Step three: tap Upload Key to import your Word, PDF, Excel, CSV, or Markdown key offline, or tap the answers manually, then save.",
+      "captions": [
+        "Step 3: Tap Upload Key for DOCX, PDF, XLSX, CSV, or MD.",
+        "Or tap choices manually and hit Save Answer Key."
+      ]
+    },
+    {
+      "id": "05_scan_review",
+      "stepBadge": "STEP 4 OF 5 • SCAN & REVIEW",
+      "headline": "Auto-capture sheets and verify flagged items",
+      "tailPauseSec": 0.45,
+      "voiceover": "Step four: tap Scan Papers and hold your phone flat over the sheet. Once the outlines turn green, PhotoGrade captures automatically. Check any flagged items on the Review screen, assign the student, and tap Save.",
+      "captions": [
+        "Step 4: Hold phone flat over the sheet until outlines turn green.",
+        "PhotoGrade captures automatically—review any flagged items.",
+        "Assign the student from your roster and tap Save & Finish."
+      ]
+    },
+    {
+      "id": "06_dashboard_export",
+      "stepBadge": "STEP 5 OF 5 • DASHBOARD & EXPORT",
+      "headline": "Review item analysis and export offline",
+      "tailPauseSec": 0.4,
+      "voiceover": "Step five: open the Exam Dashboard to see class averages and most-missed items. Tap the Export icon anytime to save an offline Excel workbook, CSV, or printable PDF report.",
+      "captions": [
+        "Step 5: Check Mean, Pass Rate, and Top Most-Missed Questions.",
+        "Tap Export for offline Excel (.xlsx), CSV, or PDF reports."
+      ]
+    },
+    {
+      "id": "07_outro",
+      "stepBadge": "READY FOR CLASSROOM USE",
+      "headline": "100% Offline • Local SQLite",
+      "tailPauseSec": 0.65,
+      "voiceover": "Five steps from answer key to gradebook, completely offline with PhotoGrade.",
+      "captions": [
+        "Five steps from answer key to gradebook — 100% offline with PhotoGrade."
+      ]
+    }
+  ]
+}

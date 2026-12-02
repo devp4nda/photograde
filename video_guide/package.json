@@ -1,0 +1,23 @@
+{
+  "name": "photograde-video-guide",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "tts": "python scripts/generate_voiceover.py",
+    "studio": "npx remotion studio src/index.ts",
+    "render": "npx remotion render src/index.ts PhotoGradeQuickStart \"../../PhotoGrade Docs and Videos/videos/PhotoGrade_QuickStart_Guide_9x16.mp4\" --codec=h264 --pixel-format=yuv420p --crf=23 --audio-codec=aac --audio-bitrate=128k",
+    "stills": "node scripts/render_stills.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "lucide-react": "0.468.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.0",
+    "typescript": "5.7.2"
+  }
+}

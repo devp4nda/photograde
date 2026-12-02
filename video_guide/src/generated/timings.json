@@ -1,0 +1,905 @@
+{
+  "voice": "en-US-AndrewMultilingualNeural",
+  "fps": 60,
+  "width": 1080,
+  "height": 1920,
+  "totalDurationInFrames": 4842,
+  "totalSeconds": 80.7,
+  "scenes": [
+    {
+      "id": "01_hook",
+      "stepBadge": "PHOTOGRADE \u2022 OFFLINE EXAM GRADER",
+      "headline": "Grade multiple-choice exams in seconds",
+      "audioFile": "audio/01_hook.mp3",
+      "audioDurationSec": 8.712,
+      "durationInFrames": 550,
+      "startFrame": 0,
+      "captions": [
+        {
+          "text": "Grade multiple-choice papers in seconds, completely offline.",
+          "startFrame": 0,
+          "endFrame": 267,
+          "words": [
+            {
+              "text": "Grade",
+              "startFrame": 0,
+              "endFrame": 25
+            },
+            {
+              "text": "multiple-choice",
+              "startFrame": 25,
+              "endFrame": 76
+            },
+            {
+              "text": "papers",
+              "startFrame": 76,
+              "endFrame": 101
+            },
+            {
+              "text": "in",
+              "startFrame": 101,
+              "endFrame": 160
+            },
+            {
+              "text": "seconds,",
+              "startFrame": 160,
+              "endFrame": 197
+            },
+            {
+              "text": "completely",
+              "startFrame": 197,
+              "endFrame": 258
+            },
+            {
+              "text": "offline.",
+              "startFrame": 258,
+              "endFrame": 267
+            }
+          ]
+        },
+        {
+          "text": "Here's how to set up and scan an exam in five quick steps.",
+          "startFrame": 267,
+          "endFrame": 538,
+          "words": [
+            {
+              "text": "Here's",
+              "startFrame": 267,
+              "endFrame": 270
+            },
+            {
+              "text": "how",
+              "startFrame": 270,
+              "endFrame": 274
+            },
+            {
+              "text": "to",
+              "startFrame": 274,
+              "endFrame": 289
+            },
+            {
+              "text": "set",
+              "startFrame": 289,
+              "endFrame": 306
+            },
+            {
+              "text": "up",
+              "startFrame": 306,
+              "endFrame": 314
+            },
+            {
+              "text": "and",
+              "startFrame": 314,
+              "endFrame": 337
+            },
+            {
+              "text": "scan",
+              "startFrame": 337,
+              "endFrame": 368
+            },
+            {
+              "text": "an",
+              "startFrame": 368,
+              "endFrame": 374
+            },
+            {
+              "text": "exam",
+              "startFrame": 374,
+              "endFrame": 425
+            },
+            {
+              "text": "in",
+              "startFrame": 425,
+              "endFrame": 432
+            },
+            {
+              "text": "five",
+              "startFrame": 432,
+              "endFrame": 455
+            },
+            {
+              "text": "quick",
+              "startFrame": 455,
+              "endFrame": 467
+            },
+            {
+              "text": "steps.",
+              "startFrame": 467,
+              "endFrame": 538
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02_class_roster",
+      "stepBadge": "STEP 1 OF 5 \u2022 CLASS & ROSTER",
+      "headline": "Create a class and load your student list",
+      "audioFile": "audio/02_class_roster.mp3",
+      "audioDurationSec": 11.496,
+      "durationInFrames": 714,
+      "startFrame": 550,
+      "captions": [
+        {
+          "text": "Step 1: Tap New Class to add a section like BSCS 2A.",
+          "startFrame": 0,
+          "endFrame": 373,
+          "words": [
+            {
+              "text": "Step",
+              "startFrame": 0,
+              "endFrame": 22
+            },
+            {
+              "text": "1:",
+              "startFrame": 22,
+              "endFrame": 81
+            },
+            {
+              "text": "Tap",
+              "startFrame": 81,
+              "endFrame": 92
+            },
+            {
+              "text": "New",
+              "startFrame": 92,
+              "endFrame": 117
+            },
+            {
+              "text": "Class",
+              "startFrame": 117,
+              "endFrame": 138
+            },
+            {
+              "text": "to",
+              "startFrame": 138,
+              "endFrame": 143
+            },
+            {
+              "text": "add",
+              "startFrame": 143,
+              "endFrame": 195
+            },
+            {
+              "text": "a",
+              "startFrame": 195,
+              "endFrame": 247
+            },
+            {
+              "text": "section",
+              "startFrame": 247,
+              "endFrame": 306
+            },
+            {
+              "text": "like",
+              "startFrame": 306,
+              "endFrame": 318
+            },
+            {
+              "text": "BSCS",
+              "startFrame": 318,
+              "endFrame": 346
+            },
+            {
+              "text": "2A.",
+              "startFrame": 346,
+              "endFrame": 373
+            }
+          ]
+        },
+        {
+          "text": "Open Students and tap Import CSV/XLSX to load your roster.",
+          "startFrame": 373,
+          "endFrame": 705,
+          "words": [
+            {
+              "text": "Open",
+              "startFrame": 373,
+              "endFrame": 383
+            },
+            {
+              "text": "Students",
+              "startFrame": 383,
+              "endFrame": 433
+            },
+            {
+              "text": "and",
+              "startFrame": 433,
+              "endFrame": 472
+            },
+            {
+              "text": "tap",
+              "startFrame": 472,
+              "endFrame": 555
+            },
+            {
+              "text": "Import",
+              "startFrame": 555,
+              "endFrame": 562
+            },
+            {
+              "text": "CSV/XLSX",
+              "startFrame": 562,
+              "endFrame": 578
+            },
+            {
+              "text": "to",
+              "startFrame": 578,
+              "endFrame": 608
+            },
+            {
+              "text": "load",
+              "startFrame": 608,
+              "endFrame": 633
+            },
+            {
+              "text": "your",
+              "startFrame": 633,
+              "endFrame": 651
+            },
+            {
+              "text": "roster.",
+              "startFrame": 651,
+              "endFrame": 705
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03_create_exam",
+      "stepBadge": "STEP 2 OF 5 \u2022 CREATE EXAM",
+      "headline": "Configure choices, sheet mode, and erasures",
+      "audioFile": "audio/03_create_exam.mp3",
+      "audioDurationSec": 13.032,
+      "durationInFrames": 806,
+      "startFrame": 1264,
+      "captions": [
+        {
+          "text": "Step 2: Set items, passing score, and choices (A\u2013D or A\u2013E).",
+          "startFrame": 0,
+          "endFrame": 463,
+          "words": [
+            {
+              "text": "Step",
+              "startFrame": 0,
+              "endFrame": 72
+            },
+            {
+              "text": "2:",
+              "startFrame": 72,
+              "endFrame": 90
+            },
+            {
+              "text": "Set",
+              "startFrame": 90,
+              "endFrame": 145
+            },
+            {
+              "text": "items,",
+              "startFrame": 145,
+              "endFrame": 164
+            },
+            {
+              "text": "passing",
+              "startFrame": 164,
+              "endFrame": 180
+            },
+            {
+              "text": "score,",
+              "startFrame": 180,
+              "endFrame": 245
+            },
+            {
+              "text": "and",
+              "startFrame": 245,
+              "endFrame": 288
+            },
+            {
+              "text": "choices",
+              "startFrame": 288,
+              "endFrame": 373
+            },
+            {
+              "text": "(A\u2013D",
+              "startFrame": 373,
+              "endFrame": 385
+            },
+            {
+              "text": "or",
+              "startFrame": 385,
+              "endFrame": 420
+            },
+            {
+              "text": "A\u2013E).",
+              "startFrame": 420,
+              "endFrame": 463
+            }
+          ]
+        },
+        {
+          "text": "Pick School Bordered Sheet and choose your erasure rule.",
+          "startFrame": 464,
+          "endFrame": 797,
+          "words": [
+            {
+              "text": "Pick",
+              "startFrame": 464,
+              "endFrame": 534
+            },
+            {
+              "text": "School",
+              "startFrame": 534,
+              "endFrame": 547
+            },
+            {
+              "text": "Bordered",
+              "startFrame": 547,
+              "endFrame": 568
+            },
+            {
+              "text": "Sheet",
+              "startFrame": 568,
+              "endFrame": 609
+            },
+            {
+              "text": "and",
+              "startFrame": 609,
+              "endFrame": 631
+            },
+            {
+              "text": "choose",
+              "startFrame": 631,
+              "endFrame": 692
+            },
+            {
+              "text": "your",
+              "startFrame": 692,
+              "endFrame": 714
+            },
+            {
+              "text": "erasure",
+              "startFrame": 714,
+              "endFrame": 720
+            },
+            {
+              "text": "rule.",
+              "startFrame": 720,
+              "endFrame": 797
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04_answer_key",
+      "stepBadge": "STEP 3 OF 5 \u2022 ANSWER KEY",
+      "headline": "Import 5 formats offline or tap answers",
+      "audioFile": "audio/04_answer_key.mp3",
+      "audioDurationSec": 11.304,
+      "durationInFrames": 703,
+      "startFrame": 2070,
+      "captions": [
+        {
+          "text": "Step 3: Tap Upload Key for DOCX, PDF, XLSX, CSV, or MD.",
+          "startFrame": 0,
+          "endFrame": 414,
+          "words": [
+            {
+              "text": "Step",
+              "startFrame": 0,
+              "endFrame": 22
+            },
+            {
+              "text": "3:",
+              "startFrame": 22,
+              "endFrame": 74
+            },
+            {
+              "text": "Tap",
+              "startFrame": 74,
+              "endFrame": 95
+            },
+            {
+              "text": "Upload",
+              "startFrame": 95,
+              "endFrame": 125
+            },
+            {
+              "text": "Key",
+              "startFrame": 125,
+              "endFrame": 149
+            },
+            {
+              "text": "for",
+              "startFrame": 149,
+              "endFrame": 159
+            },
+            {
+              "text": "DOCX,",
+              "startFrame": 159,
+              "endFrame": 188
+            },
+            {
+              "text": "PDF,",
+              "startFrame": 188,
+              "endFrame": 224
+            },
+            {
+              "text": "XLSX,",
+              "startFrame": 224,
+              "endFrame": 292
+            },
+            {
+              "text": "CSV,",
+              "startFrame": 292,
+              "endFrame": 339
+            },
+            {
+              "text": "or",
+              "startFrame": 339,
+              "endFrame": 408
+            },
+            {
+              "text": "MD.",
+              "startFrame": 408,
+              "endFrame": 414
+            }
+          ]
+        },
+        {
+          "text": "Or tap choices manually and hit Save Answer Key.",
+          "startFrame": 414,
+          "endFrame": 693,
+          "words": [
+            {
+              "text": "Or",
+              "startFrame": 414,
+              "endFrame": 443
+            },
+            {
+              "text": "tap",
+              "startFrame": 443,
+              "endFrame": 456
+            },
+            {
+              "text": "choices",
+              "startFrame": 456,
+              "endFrame": 520
+            },
+            {
+              "text": "manually",
+              "startFrame": 520,
+              "endFrame": 525
+            },
+            {
+              "text": "and",
+              "startFrame": 525,
+              "endFrame": 546
+            },
+            {
+              "text": "hit",
+              "startFrame": 546,
+              "endFrame": 563
+            },
+            {
+              "text": "Save",
+              "startFrame": 563,
+              "endFrame": 620
+            },
+            {
+              "text": "Answer",
+              "startFrame": 620,
+              "endFrame": 628
+            },
+            {
+              "text": "Key.",
+              "startFrame": 628,
+              "endFrame": 693
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05_scan_review",
+      "stepBadge": "STEP 4 OF 5 \u2022 SCAN & REVIEW",
+      "headline": "Auto-capture sheets and verify flagged items",
+      "audioFile": "audio/05_scan_review.mp3",
+      "audioDurationSec": 14.712,
+      "durationInFrames": 910,
+      "startFrame": 2773,
+      "captions": [
+        {
+          "text": "Step 4: Hold phone flat over the sheet until outlines turn green.",
+          "startFrame": 0,
+          "endFrame": 301,
+          "words": [
+            {
+              "text": "Step",
+              "startFrame": 0,
+              "endFrame": 23
+            },
+            {
+              "text": "4:",
+              "startFrame": 23,
+              "endFrame": 73
+            },
+            {
+              "text": "Hold",
+              "startFrame": 73,
+              "endFrame": 106
+            },
+            {
+              "text": "phone",
+              "startFrame": 106,
+              "endFrame": 148
+            },
+            {
+              "text": "flat",
+              "startFrame": 148,
+              "endFrame": 156
+            },
+            {
+              "text": "over",
+              "startFrame": 156,
+              "endFrame": 170
+            },
+            {
+              "text": "the",
+              "startFrame": 170,
+              "endFrame": 178
+            },
+            {
+              "text": "sheet",
+              "startFrame": 178,
+              "endFrame": 199
+            },
+            {
+              "text": "until",
+              "startFrame": 199,
+              "endFrame": 228
+            },
+            {
+              "text": "outlines",
+              "startFrame": 228,
+              "endFrame": 242
+            },
+            {
+              "text": "turn",
+              "startFrame": 242,
+              "endFrame": 290
+            },
+            {
+              "text": "green.",
+              "startFrame": 290,
+              "endFrame": 301
+            }
+          ]
+        },
+        {
+          "text": "PhotoGrade captures automatically\u2014review any flagged items.",
+          "startFrame": 301,
+          "endFrame": 585,
+          "words": [
+            {
+              "text": "PhotoGrade",
+              "startFrame": 301,
+              "endFrame": 309
+            },
+            {
+              "text": "captures",
+              "startFrame": 309,
+              "endFrame": 357
+            },
+            {
+              "text": "automatically\u2014review",
+              "startFrame": 357,
+              "endFrame": 403
+            },
+            {
+              "text": "any",
+              "startFrame": 403,
+              "endFrame": 450
+            },
+            {
+              "text": "flagged",
+              "startFrame": 450,
+              "endFrame": 567
+            },
+            {
+              "text": "items.",
+              "startFrame": 567,
+              "endFrame": 585
+            }
+          ]
+        },
+        {
+          "text": "Assign the student from your roster and tap Save & Finish.",
+          "startFrame": 585,
+          "endFrame": 898,
+          "words": [
+            {
+              "text": "Assign",
+              "startFrame": 585,
+              "endFrame": 600
+            },
+            {
+              "text": "the",
+              "startFrame": 600,
+              "endFrame": 629
+            },
+            {
+              "text": "student",
+              "startFrame": 629,
+              "endFrame": 656
+            },
+            {
+              "text": "from",
+              "startFrame": 656,
+              "endFrame": 659
+            },
+            {
+              "text": "your",
+              "startFrame": 659,
+              "endFrame": 680
+            },
+            {
+              "text": "roster",
+              "startFrame": 680,
+              "endFrame": 729
+            },
+            {
+              "text": "and",
+              "startFrame": 729,
+              "endFrame": 748
+            },
+            {
+              "text": "tap",
+              "startFrame": 748,
+              "endFrame": 751
+            },
+            {
+              "text": "Save",
+              "startFrame": 751,
+              "endFrame": 817
+            },
+            {
+              "text": "&",
+              "startFrame": 817,
+              "endFrame": 834
+            },
+            {
+              "text": "Finish.",
+              "startFrame": 834,
+              "endFrame": 898
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06_dashboard_export",
+      "stepBadge": "STEP 5 OF 5 \u2022 DASHBOARD & EXPORT",
+      "headline": "Review item analysis and export offline",
+      "audioFile": "audio/06_dashboard_export.mp3",
+      "audioDurationSec": 13.32,
+      "durationInFrames": 824,
+      "startFrame": 3683,
+      "captions": [
+        {
+          "text": "Step 5: Check Mean, Pass Rate, and Top Most-Missed Questions.",
+          "startFrame": 0,
+          "endFrame": 355,
+          "words": [
+            {
+              "text": "Step",
+              "startFrame": 0,
+              "endFrame": 20
+            },
+            {
+              "text": "5:",
+              "startFrame": 20,
+              "endFrame": 87
+            },
+            {
+              "text": "Check",
+              "startFrame": 87,
+              "endFrame": 90
+            },
+            {
+              "text": "Mean,",
+              "startFrame": 90,
+              "endFrame": 147
+            },
+            {
+              "text": "Pass",
+              "startFrame": 147,
+              "endFrame": 151
+            },
+            {
+              "text": "Rate,",
+              "startFrame": 151,
+              "endFrame": 170
+            },
+            {
+              "text": "and",
+              "startFrame": 170,
+              "endFrame": 237
+            },
+            {
+              "text": "Top",
+              "startFrame": 237,
+              "endFrame": 249
+            },
+            {
+              "text": "Most-Missed",
+              "startFrame": 249,
+              "endFrame": 342
+            },
+            {
+              "text": "Questions.",
+              "startFrame": 342,
+              "endFrame": 355
+            }
+          ]
+        },
+        {
+          "text": "Tap Export for offline Excel (.xlsx), CSV, or PDF reports.",
+          "startFrame": 355,
+          "endFrame": 814,
+          "words": [
+            {
+              "text": "Tap",
+              "startFrame": 355,
+              "endFrame": 387
+            },
+            {
+              "text": "Export",
+              "startFrame": 387,
+              "endFrame": 425
+            },
+            {
+              "text": "for",
+              "startFrame": 425,
+              "endFrame": 472
+            },
+            {
+              "text": "offline",
+              "startFrame": 472,
+              "endFrame": 495
+            },
+            {
+              "text": "Excel",
+              "startFrame": 495,
+              "endFrame": 531
+            },
+            {
+              "text": "(.xlsx),",
+              "startFrame": 531,
+              "endFrame": 555
+            },
+            {
+              "text": "CSV,",
+              "startFrame": 555,
+              "endFrame": 610
+            },
+            {
+              "text": "or",
+              "startFrame": 610,
+              "endFrame": 695
+            },
+            {
+              "text": "PDF",
+              "startFrame": 695,
+              "endFrame": 753
+            },
+            {
+              "text": "reports.",
+              "startFrame": 753,
+              "endFrame": 814
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07_outro",
+      "stepBadge": "READY FOR CLASSROOM USE",
+      "headline": "100% Offline \u2022 Local SQLite",
+      "audioFile": "audio/07_outro.mp3",
+      "audioDurationSec": 4.92,
+      "durationInFrames": 335,
+      "startFrame": 4507,
+      "captions": [
+        {
+          "text": "Five steps from answer key to gradebook \u2014 100% offline with PhotoGrade.",
+          "startFrame": 0,
+          "endFrame": 310,
+          "words": [
+            {
+              "text": "Five",
+              "startFrame": 0,
+              "endFrame": 21
+            },
+            {
+              "text": "steps",
+              "startFrame": 21,
+              "endFrame": 46
+            },
+            {
+              "text": "from",
+              "startFrame": 46,
+              "endFrame": 67
+            },
+            {
+              "text": "answer",
+              "startFrame": 67,
+              "endFrame": 97
+            },
+            {
+              "text": "key",
+              "startFrame": 97,
+              "endFrame": 114
+            },
+            {
+              "text": "to",
+              "startFrame": 114,
+              "endFrame": 126
+            },
+            {
+              "text": "gradebook",
+              "startFrame": 126,
+              "endFrame": 169
+            },
+            {
+              "text": "\u2014",
+              "startFrame": 169,
+              "endFrame": 177
+            },
+            {
+              "text": "100%",
+              "startFrame": 177,
+              "endFrame": 194
+            },
+            {
+              "text": "offline",
+              "startFrame": 194,
+              "endFrame": 228
+            },
+            {
+              "text": "with",
+              "startFrame": 228,
+              "endFrame": 249
+            },
+            {
+              "text": "PhotoGrade.",
+              "startFrame": 249,
+              "endFrame": 310
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
